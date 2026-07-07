@@ -1,62 +1,372 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coming Soon</title>
-<style>
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-
-  body {
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: linear-gradient(135deg, #1e1e2f, #2d2d44);
-    color: #f5f5f5;
-    text-align: center;
-  }
-
-  .container {
-    padding: 2rem;
-  }
-
-  h1 {
-    font-size: 2.5rem;
-    font-weight: 600;
-    margin-bottom: 1rem;
-    letter-spacing: -0.02em;
-  }
-
-  p {
-    font-size: 1.1rem;
-    color: #b8b8c8;
-  }
-
-  .dots span {
-    display: inline-block;
-    animation: bounce 1.4s infinite ease-in-out both;
-    font-size: 1.5rem;
-  }
-
-  .dots span:nth-child(1) { animation-delay: -0.32s; }
-  .dots span:nth-child(2) { animation-delay: -0.16s; }
-
-  @keyframes bounce {
-    0%, 80%, 100% { opacity: 0.3; }
-    40% { opacity: 1; }
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tone & Tensor — AI Music Consultancy</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <h1>We'll be here soon</h1>
-    <p>Our website is currently under construction. Please check back shortly<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <a href="#intro" class="nav-logo">
+      <img src="tnt - Copy - Copy.png" alt="Tone & Tensor logo">
+      <span class="nav-logo-text">Tone <span>&</span> Tensor</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#intro">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#book" class="nav-cta">Book a Call</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── INTRO ── -->
+  <section id="intro">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-eyebrow">AI Music Consultancy</span>
+        <h1 class="hero-title">
+          We get paid to make sure AI <em>doesn't</em> replace musicians.
+        </h1>
+        <p class="hero-body">
+          Every major technology has two phases. The piano started as a parlor toy and became Carnegie Hall.
+          The internet started as AOL chat rooms and became the backbone of banking, healthcare, and government.
+          The phase-two builders are the ones who got rich. <strong>AI music is at AOL right now.</strong>
+          We build phase two.
+        </p>
+        <p class="hero-body">
+          In 1787, Mozart's Musical Dice Game algorithmically generated unique minuets by rolling dice.
+          Generative music is 240 years old. We're not reinventing it — we're finally finishing it.
+        </p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-primary">Book a Free Discovery Call</a>
+          <a href="#services" class="btn btn-secondary">See What We Build</a>
+        </div>
+      </div>
+      <div class="hero-logo-wrap">
+        <img src="tnt - Copy - Copy.png" alt="Tone & Tensor">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── THE TECHNICAL CEILING ── -->
+  <div class="value-strip">
+    <div class="value-strip-header">
+      <p class="value-strip-label">The Problem</p>
+      <h2 class="value-strip-title">The music industry is hitting a technical ceiling it can't break alone.</h2>
+    </div>
+    <div class="value-grid">
+      <div class="value-item">
+        <div class="value-icon">&#9201;</div>
+        <h3>Cue Friction</h3>
+        <p>Live bands play flawlessly together, but syncing with stage tech still requires endless, manual rehearsal.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">&#9878;</div>
+        <h3>Translation Gap</h3>
+        <p>Music lawyers understand copyright law, but they cannot decipher the complex AI claims made by tech corporations.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">&#128274;</div>
+        <h3>Asset Exposure</h3>
+        <p>Labels want custom AI tools to monetize their catalogs, but uploading assets to big tech risks their data security.</p>
+      </div>
+    </div>
   </div>
+
+  <!-- ── WHO WE SERVE ── -->
+  <section id="services">
+    <div class="section-inner">
+      <span class="section-label">Who We Serve</span>
+      <h2 class="section-title">Three pillars. One consultancy.</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">
+        We bridge the gap between cutting-edge AI research and practical musical application
+        for creators, performers, and the industry.
+      </p>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">&#128187;</div>
+          <h3 class="service-title">The Creators</h3>
+          <p class="service-type">Producers &amp; Songwriters</p>
+          <p class="service-desc">
+            We build custom studio tools and help navigate the messy world of AI monetization
+            and watermarking, ensuring you can commercialize AI-assisted tracks on your terms.
+          </p>
+          <ul class="service-solutions">
+            <li>Custom DAW integration</li>
+            <li>AI monetization strategy</li>
+            <li>Watermark &amp; tracking tech</li>
+          </ul>
+        </div>
+
+        <div class="service-card service-card--accent">
+          <div class="service-icon">&#127908;</div>
+          <h3 class="service-title">The Performers</h3>
+          <p class="service-type">Live Artists &amp; DJs</p>
+          <p class="service-desc">
+            Our focus is the stage. We build lightweight software for real-time AI generation
+            and live, interactive audio experiences that run on a single laptop.
+          </p>
+          <ul class="service-solutions">
+            <li>Real-time AI audio generation</li>
+            <li>Interactive stage tools</li>
+            <li>Ableton &amp; hardware integration</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">&#9878;</div>
+          <h3 class="service-title">The Industry</h3>
+          <p class="service-type">Labels &amp; Legal Teams</p>
+          <p class="service-desc">
+            We build proprietary AI generators trained strictly on your own catalog, while
+            providing the technical and copyright advisory you need to protect your assets.
+          </p>
+          <ul class="service-solutions">
+            <li>Custom AI generators</li>
+            <li>In-house data training</li>
+            <li>IP &amp; copyright advisory</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="solutions-list-wrap">
+        <p class="solutions-label">Our core capabilities</p>
+        <ul class="solutions-list">
+          <li>Custom Technical Reports &amp; Feasibility Studies</li>
+          <li>Market &amp; Technological Advancement Research</li>
+          <li>Domain-Specific Musical LLM Agents</li>
+          <li>Real-time, Edge-Optimized &amp; Lightweight Deep Learning Models</li>
+          <li>Artist Cognition Augmentation</li>
+          <li>Music AI Infrastructure &amp; Multi-cloud Solutions</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section id="process" class="section--alt">
+    <div class="section-inner">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-title">Our end-to-end process.</h2>
+      <div class="divider"></div>
+
+      <div class="process-steps">
+
+        <div class="process-step">
+          <div class="process-number">01</div>
+          <h3 class="process-title">Free Discovery</h3>
+          <p class="process-desc">
+            We sit down, listen to your specific bottlenecks, and figure out exactly what
+            kind of solution you need — no jargon, no pitch deck.
+          </p>
+          <ul class="process-details">
+            <li>Introductory session</li>
+            <li>Identify bottlenecks &amp; goals</li>
+          </ul>
+        </div>
+
+        <div class="process-connector" aria-hidden="true">&#8594;</div>
+
+        <div class="process-step">
+          <div class="process-number">02</div>
+          <h3 class="process-title">Custom Blueprint</h3>
+          <p class="process-desc">
+            We design a tailored plan scoped to what you actually need — lightweight where
+            possible, robust where it matters.
+          </p>
+          <ul class="process-details">
+            <li>Scope the lightweight solution</li>
+            <li>Technical &amp; timeline mapping</li>
+          </ul>
+        </div>
+
+        <div class="process-connector" aria-hidden="true">&#8594;</div>
+
+        <div class="process-step">
+          <div class="process-number">03</div>
+          <h3 class="process-title">End-to-End Build</h3>
+          <p class="process-desc">
+            We build it, integrate it, and train your team on it. You own everything —
+            no dependency on us to keep the lights on.
+          </p>
+          <ul class="process-details">
+            <li>Development &amp; integration</li>
+            <li>Final handoff &amp; training</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RECENT WORK ── -->
+  <section id="work">
+    <div class="section-inner">
+      <span class="section-label">Recent Successes</span>
+      <h2 class="section-title">Proven in the field.</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">
+        Track record across infrastructure, legal compliance, and live performance technology.
+      </p>
+
+      <div class="work-grid">
+
+        <div class="work-card">
+          <div class="work-tag work-tag--industry">Industry Infrastructure</div>
+          <h3 class="work-partner">Moodworks.io</h3>
+          <p class="work-project">End-to-End AI Generation &amp; Training Pipeline</p>
+          <p class="work-desc">
+            Built a custom text-to-music model alongside an LLM-verified data annotation
+            platform — where an LLM validates human-labelled data before it enters the
+            training pipeline.
+          </p>
+        </div>
+
+        <div class="work-card">
+          <div class="work-tag work-tag--legal">Legal &amp; IP Advisory</div>
+          <h3 class="work-partner">PRS for Music UK</h3>
+          <p class="work-project">Translating AI Research into Legal Defense</p>
+          <p class="work-desc">
+            Acting as technical translators for PRS lawyers, decoding bleeding-edge AI
+            research to prove the exact financial value of human music used in corporate
+            training data.
+          </p>
+        </div>
+
+        <div class="work-card">
+          <div class="work-tag work-tag--performance">Live Performance — ICMC 2025</div>
+          <h3 class="work-partner">Dance Performer Framework</h3>
+          <p class="work-project">Real-Time AI Gesture Control</p>
+          <p class="work-desc">
+            A laptop-only framework that learns a performer's body movements in real-time,
+            mapping gestures to live DAW controls. Published at the International Computer
+            Music Conference 2025.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BOOK A CALL ── -->
+  <section id="book" class="section--alt">
+    <div class="section-inner">
+      <span class="section-label">Work With Us</span>
+      <h2 class="section-title">Start with a free discovery call.</h2>
+      <div class="divider"></div>
+      <div class="book-card">
+        <div class="book-card-body">
+          <p>
+            Everything starts with a conversation. We'll listen to your specific bottlenecks,
+            identify what kind of solution fits, and outline what working together could look like —
+            no commitment required.
+          </p>
+          <ul class="book-perks">
+            <li><span class="perk-dot"></span> 30-minute video or phone call</li>
+            <li><span class="perk-dot"></span> Speak directly with a founding team member</li>
+            <li><span class="perk-dot"></span> Clear next steps, whatever you decide</li>
+            <li><span class="perk-dot"></span> No pitch decks. No strings attached.</li>
+          </ul>
+        </div>
+        <div class="book-cta-wrap">
+          <a href="https://calendly.com" target="_blank" rel="noopener" class="btn btn-book">
+            Schedule a Call &rarr;
+          </a>
+          <p class="book-note">Secure scheduling via Calendly</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TEAM ── -->
+  <section id="team">
+    <div class="section-inner">
+      <span class="section-label">The People</span>
+      <h2 class="section-title">Meet the team</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">
+        Two engineers who are also working musicians. That's not a coincidence — it's the whole point.
+      </p>
+
+      <div class="team-grid">
+
+        <div class="team-card">
+          <div class="team-photo">
+            <div class="team-photo-placeholder">
+              <div class="team-photo-avatar">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="18" r="9" fill="rgba(26,74,122,0.4)"/>
+                  <path d="M6 42c0-9.941 8.059-18 18-18s18 8.059 18 18" fill="rgba(26,74,122,0.4)"/>
+                </svg>
+              </div>
+              <span class="team-photo-label">Photo coming soon</span>
+            </div>
+          </div>
+          <div class="team-info">
+            <p class="team-name">Ali Bahrani</p>
+            <div class="team-roles">
+              <span class="team-role">Senior Software Engineer</span>
+              <span class="team-role-divider">·</span>
+              <span class="team-role-alt">Vocalist &amp; Musical Theatre Performer</span>
+            </div>
+            <p class="team-bio">
+              Ali brings deep software engineering expertise to every engagement, with a focus on
+              building robust, production-grade AI systems. As a vocalist and musical theatre performer,
+              he understands what artists actually need — and what they stand to lose. That duality
+              drives every technical decision he makes.
+            </p>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <div class="team-photo-placeholder">
+              <div class="team-photo-avatar">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="18" r="9" fill="rgba(192,122,56,0.4)"/>
+                  <path d="M6 42c0-9.941 8.059-18 18-18s18 8.059 18 18" fill="rgba(192,122,56,0.4)"/>
+                </svg>
+              </div>
+              <span class="team-photo-label">Photo coming soon</span>
+            </div>
+          </div>
+          <div class="team-info">
+            <p class="team-name">Mahya Khazaei</p>
+            <div class="team-roles">
+              <span class="team-role">Senior ML Engineer</span>
+              <span class="team-role-divider">·</span>
+              <span class="team-role-alt">Pianist &amp; Composer</span>
+            </div>
+            <p class="team-bio">
+              Mahya specialises in machine learning systems for audio and music, from custom model
+              training pipelines to real-time inference at the edge. As a pianist and composer, she
+              approaches every model with an ear for what makes music feel human — and the technical
+              rigour to protect it.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">
+      <img src="tnt - Copy - Copy.png" alt="Tone & Tensor">
+      <span class="footer-logo-text">Tone &amp; Tensor</span>
+    </div>
+    <p>&copy; 2026 Tone &amp; Tensor. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>
